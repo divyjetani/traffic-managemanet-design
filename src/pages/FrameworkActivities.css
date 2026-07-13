@@ -1,0 +1,28 @@
+.framework-activities .intro {
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.activity-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.activity-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  border-top: 4px solid #1a237e;
+  transition: transform 0.2s;
+}
+
+.activity-card:hover {
+  transform: translateY(-4px);
+}
+
+.activity-card h3 {
+  color: #1a237e;
+  margin-bottom: 0.8rem;
+}

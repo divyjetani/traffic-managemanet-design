@@ -1,0 +1,23 @@
+.layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout-body {
+  display: flex;
+  flex: 1;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  min-height: calc(100vh - 60px - 50px); /* navbar + footer heights */
+}
+
+/* Responsive: sidebar as fixed overlay on small screens */
+@media (max-width: 767px) {
+  .main-content {
+    padding: 1rem;
+  }
+}

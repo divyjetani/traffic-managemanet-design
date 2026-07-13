@@ -1,0 +1,17 @@
+.risk-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.risk-card {
+  background: #fff8e1;
+  border-left: 6px solid #ff6f00;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.risk-title {
+  color: #bf360c;
+  margin-bottom: 0.8rem;
+}

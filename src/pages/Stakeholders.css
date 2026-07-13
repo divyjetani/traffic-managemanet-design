@@ -1,0 +1,18 @@
+.stakeholder-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.stakeholder-list li {
+  background: white;
+  padding: 1rem 1.2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  font-size: 1.05rem;
+}
+
+.stakeholder-icon {
+  margin-right: 0.5rem;
+}

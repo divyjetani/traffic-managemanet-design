@@ -1,0 +1,26 @@
+.scenario h1 {
+  color: #1a237e;
+  margin-bottom: 1.5rem;
+}
+
+.scenario-text {
+  margin-bottom: 2rem;
+}
+
+.scenario-text p {
+  margin-bottom: 1rem;
+}
+
+.scenario-text ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.highlight-box {
+  background: #fff3e0;
+  border-left: 6px solid #ff6f00;
+  padding: 1rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}

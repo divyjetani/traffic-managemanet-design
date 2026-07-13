@@ -1,0 +1,30 @@
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tab {
+  padding: 0.7rem 1.4rem;
+  border: 2px solid #1a237e;
+  background: white;
+  color: #1a237e;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab.active {
+  background: #1a237e;
+  color: white;
+}
+
+.tab:hover:not(.active) {
+  background: #e8eaf6;
+}
+
+.req-list {
+  margin-left: 1.5rem;
+  line-height: 2;
+}
